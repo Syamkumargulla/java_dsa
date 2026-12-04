@@ -22,7 +22,7 @@ public class classs {
 
         Mobiles f2 = new Mobiles();
         f2.brand ="nokia";
-        f2.price = 22000;
+        f2.price = 222000;
 
     }
 
